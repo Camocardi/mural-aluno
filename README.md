@@ -45,6 +45,6 @@ Cada documento está em `.docx` (modelo SpinOff) e em `.pdf` (para ler direto no
 
 | Papel | Nome |
 |---|---|
-| Product Owner | [Nome do professor] |
-| Scrum Master | [Integrante 1] |
-| Desenvolvedores | [Integrante 1], [Integrante 2], [Integrante 3], [Integrante 4] |
+| Product Owner | Fabio de Paula Santos |
+| Scrum Master | Mateus Zerbini |
+| Desenvolvedores | Mateus Zerbini, Adriano Camocardi Junior, Mario Henrique Pedrao, Erick Henrique |
