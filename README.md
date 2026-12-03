@@ -3,7 +3,7 @@
 Aplicativo Android (Kotlin + Jetpack Compose + Room) para comunicar ausências de docentes nos Institutos Federais.
 Projeto final de Programação de Dispositivos Móveis (SLTPRIS 2026-2), desenvolvido com o processo SpinOff (Scrum).
 
-**Recorte:** foco na comunicação da ausência docente. Professor, CAE e Coordenação publicam avisos (aula cancelada, troca de aula ou outro aviso) informando turma, data e horário; todos veem o mural geral do dia e filtram por turma, data e horário. Login com e-mail institucional: @aluno.if.edu.br é aluno, @if.edu.br é servidor (perfil do cadastro). São 3 casos de uso (Autenticar, Consultar mural, Manter aviso) e 3 telas (Login, Mural, Novo aviso).
+**Recorte:** foco na comunicação da ausência docente. Professor, CAE e Coordenação publicam avisos (aula cancelada, troca de aula ou outro aviso) informando turma, data e horário; todos veem o mural geral do dia e filtram por turma, data e horário. Login com e-mail institucional: @aluno.ifsp.edu.br é aluno, @ifsp.edu.br é servidor (perfil do cadastro). São 3 casos de uso (Autenticar, Consultar mural, Manter aviso) e 3 telas (Login, Mural, Novo aviso).
 
 ## Estrutura (modelo SpinOff)
 
@@ -48,6 +48,6 @@ Cada documento está em `.docx` (modelo SpinOff) e em `.pdf` (para ler direto no
 
 | Papel | Nome |
 |---|---|
-| Product Owner | [Nome do professor] |
-| Scrum Master | [Integrante 1] |
-| Desenvolvedores | [Integrante 1], [Integrante 2], [Integrante 3], [Integrante 4] |
+| Product Owner | Fabio Santos |
+| Scrum Master | Mario Pedrao |
+| Desenvolvedores | Mario Pedrao, Erick Henrique, Adriano Camocardi, Mateus Zerbini |
